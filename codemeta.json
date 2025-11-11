@@ -1,0 +1,23 @@
+{
+    "@context": "https://w3id.org/codemeta/3.0",
+    "type": "SoftwareSourceCode",
+    "applicationCategory": "Engineering",
+    "codeRepository": "https://github.com/cs-jansen/Craigware",
+    "dateCreated": "2025-11-11",
+    "datePublished": "2025-11-11",
+    "description": "This is a dummy software release intended to test the ability to link a DesignSafe publication with a GitHub account.",
+    "funder": {
+        "type": "Organization",
+        "name": "University of Texas"
+    },
+    "keywords": [
+        "Earthquakes",
+        "Seismology",
+        "Liquefaction"
+    ],
+    "license": "https://spdx.org/licenses/AGPL-3.0",
+    "name": "Craigware",
+    "operatingSystem": "Linux",
+    "programmingLanguage": "Python 3",
+    "relatedLink": "DesignSafe-ci.org"
+}
